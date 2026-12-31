@@ -1,0 +1,45 @@
+body {
+    background-color: lightgray;
+    font-family: Arial, sans-serif;
+}
+
+.id-card {
+    width: 600px;
+    margin: 50px auto;
+    background-color: white;
+    border: 2px solid black;
+}
+
+.header {
+    background-color: maroon;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+.header h2 {
+    margin: 5px;
+}
+
+.content {
+    display: flex;
+    justify-content: space-between;
+    padding: 25px;
+}
+
+.details {
+    line-height: 2;
+}
+
+.photo img {
+    width: 120px;
+    height: 150px;
+    border: 2px solid gray;
+}
+
+.footer {
+    background-color: lightgray;
+    text-align: center;
+    padding: 5px;
+    font-weight: bold;
+}
