@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JewelAura — Fine Jewellery Store</title>
+    <link rel="stylesheet" href="project.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="#cat-all" class="logo-text">
+            <i class="fa-regular fa-gem"></i> JEWEL<span>AURA</span>
+        </a>
+
+        <nav class="nav-links">
+            <a href="#categories">Collections</a>
+            <a href="#craft">Craft</a>
+            <a href="#lookbook">Lookbook</a>
+            <a href="#offers">Offers</a>
+        </nav>
+
+        <div class="nav-search">
+            <input type="text" placeholder="Search rings, chokers, kadas..." class="search-input">
+            <button class="search-btn" aria-label="Search">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+        </div>
+
+        <div class="nav-actions">
+            <a href="#lookbook" class="action-btn"><i class="fa-regular fa-heart"></i> Saved</a>
+            <a href="#offers" class="login-btn">Bag (0)</a>
+        </div>
+    </header>
+
+    <section class="hero-section">
+        <div class="hero-overlay">
+            <div class="hero-content">
+                <span class="badge">AUTUMN / BRIDAL EDIT</span>
+                <h1>Heirlooms Made for Every Chapter</h1>
+                <p>BIS-hallmarked 22K gold, certified diamonds, and hand-finished 925 silver designed to look just as striking up close.</p>
+                <div class="hero-buttons">
+                    <a href="#categories" class="btn-primary">Shop Bestsellers</a>
+                    <a href="#craft" class="btn-secondary">Explore Craft</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="catalog-wrapper" id="categories">
+        <span id="cat-all" class="filter-anchor"></span>
+        <span id="cat-rings" class="filter-anchor"></span>
+        <span id="cat-necklaces" class="filter-anchor"></span>
+        <span id="cat-earrings" class="filter-anchor"></span>
+        <span id="cat-bangles" class="filter-anchor"></span>
+        <span id="cat-bridal" class="filter-anchor"></span>
+        <span id="cat-silver" class="filter-anchor"></span>
+
+        <section class="genre-bar">
+            <a href="#cat-all" class="genre-pill default-active">All Pieces</a>
+            <a href="#cat-rings" class="genre-pill">Rings</a>
+            <a href="#cat-necklaces" class="genre-pill">Necklaces</a>
+            <a href="#cat-earrings" class="genre-pill">Earrings</a>
+            <a href="#cat-bangles" class="genre-pill">Bangles</a>
+            <a href="#cat-bridal" class="genre-pill">Bridal</a>
+            <a href="#cat-silver" class="genre-pill">925 Silver</a>
+        </section>
+
+        <main class="store-section" id="featured">
+            <div class="section-header">
+                <div>
+                    <p class="eyebrow">CURATED CATALOG</p>
+                    <h2>Signature Pieces</h2>
+                </div>
+                <a href="#cat-all" class="view-all">Reset Filter</a>
+            </div>
+
+            <div class="jewel-grid">
+                <article class="jewel-card" data-category="rings bridal">
+                    <div class="card-media">
+                        <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=700&q=80" alt="Aurora Solitaire Ring">
+                        <span class="pill-tag">-15%</span>
+                    </div>
+                    <div class="card-body">
+                        <span class="meta-line">18K White Gold • IGI Certified</span>
+                        <h3>Aurora Solitaire Ring</h3>
+                        <div class="price-row">
+                            <span class="new-price">₹27,999</span>
+                            <span class="old-price">₹32,999</span>
+                        </div>
+                        <a href="#offers" class="buy-btn">Add to Bag</a>
+                    </div>
+                </article>
+
+                <article class="jewel-card" data-category="necklaces bridal">
+                    <div class="card-media">
+                        <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=700&q=80" alt="Rajwada Temple Choker">
+                        <span class="pill-tag gold">Bridal</span>
+                    </div>
+                    <div class="card-body">
+                        <span class="meta-line">22K Gold • BIS 916 Hallmarked</span>
+                        <h3>Rajwada Temple Choker</h3>
+                        <div class="price-row">
+                            <span class="new-price">₹84,500</span>
+                        </div>
+                        <a href="#offers" class="buy-btn">Add to Bag</a>
+                    </div>
+                </article>
+
+                <article class="jewel-card" data-category="earrings silver">
+                    <div class="card-media">
+                        <img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=700&q=80" alt="Chandbali Drop Jhumkas">
+                        <span class="pill-tag">-20%</span>
+                    </div>
+                    <div class="card-body">
+                        <span class="meta-line">Gold Vermeil • Freshwater Pearl</span>
+                        <h3>Chandbali Drop Jhumkas</h3>
+                        <div class="price-row">
+                            <span class="new-price">₹11,999</span>
+                            <span class="old-price">₹14,999</span>
+                        </div>
+                        <a href="#offers" class="buy-btn">Add to Bag</a>
+                    </div>
+                </article>
+
+                <article class="jewel-card" data-category="bangles bridal">
+                    <div class="card-media">
+                        <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=700&q=80" alt="Meenakari Kada Set">
+                        <span class="pill-tag">-10%</span>
+                    </div>
+                    <div class="card-body">
+                        <span class="meta-line">22K Gold • Hand Enamelled</span>
+                        <h3>Meenakari Kada Set</h3>
+                        <div class="price-row">
+                            <span class="new-price">₹55,800</span>
+                            <span class="old-price">₹62,000</span>
+                        </div>
+                        <a href="#offers" class="buy-btn">Add to Bag</a>
+                    </div>
+                </article>
+
+                <article class="jewel-card" data-category="necklaces silver">
+                    <div class="card-media">
+                        <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=700&q=80" alt="Celestial Star Pendant">
+                    </div>
+                    <div class="card-body">
+                        <span class="meta-line">925 Sterling Silver • Daily Wear</span>
+                        <h3>Celestial Star Pendant</h3>
+                        <div class="price-row">
+                            <span class="new-price">₹2,499</span>
+                        </div>
+                        <a href="#offers" class="buy-btn">Add to Bag</a>
+                    </div>
+                </article>
+
+                <article class="jewel-card" data-category="rings silver">
+                    <div class="card-media">
+                        <img src="https://images.unsplash.com/photo-1603561596112-0a132b757442?auto=format&fit=crop&w=700&q=80" alt="Velvet Eternity Band">
+                        <span class="pill-tag">-25%</span>
+                    </div>
+                    <div class="card-body">
+                        <span class="meta-line">Rose Gold Vermeil • Stackable</span>
+                        <h3>Velvet Eternity Band</h3>
+                        <div class="price-row">
+                            <span class="new-price">₹4,499</span>
+                            <span class="old-price">₹5,999</span>
+                        </div>
+                        <a href="#offers" class="buy-btn">Add to Bag</a>
+                    </div>
+                </article>
+
+                <article class="jewel-card" data-category="earrings bridal">
+                    <div class="card-media">
+                        <img src="https://images.unsplash.com/photo-1630019852942-f89202989a59?auto=format&fit=crop&w=700&q=80" alt="Noor Bridal Studs">
+                        <span class="pill-tag">-30%</span>
+                    </div>
+                    <div class="card-body">
+                        <span class="meta-line">Polki Kundan • Festive Edit</span>
+                        <h3>Noor Bridal Studs</h3>
+                        <div class="price-row">
+                            <span class="new-price">₹13,999</span>
+                            <span class="old-price">₹19,999</span>
+                        </div>
+                        <a href="#offers" class="buy-btn">Add to Bag</a>
+                    </div>
+                </article>
+
+                <article class="jewel-card" data-category="bangles silver">
+                    <div class="card-media">
+                        <img src="https://images.unsplash.com/photo-1573408301185-9146fe634ad0?auto=format&fit=crop&w=700&q=80" alt="Minimalist Cuff Bracelet">
+                    </div>
+                    <div class="card-body">
+                        <span class="meta-line">925 Silver • Sculpted Cuff</span>
+                        <h3>Minimalist Cuff Bracelet</h3>
+                        <div class="price-row">
+                            <span class="new-price">₹3,899</span>
+                        </div>
+                        <a href="#offers" class="buy-btn">Add to Bag</a>
+                    </div>
+                </article>
+            </div>
+        </main>
+    </div>
+
+    <!-- Lower
